@@ -8,6 +8,7 @@
 ### Arrays og Samlinger
 ### Debugging værktøjer
 
+***
 
 ## Database og Client side
 
@@ -17,6 +18,7 @@
 ### Nøgler og relationer
 ### JOIN
 
+***
 
 ## Netværk og Computerteknologi
 
@@ -25,6 +27,7 @@
 ### Event Handling
 ### Asynkron Programmering
 
+***
 
 ## Konklusion
 
