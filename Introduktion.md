@@ -8,7 +8,7 @@
 ### Debugging værktøjer
 
 ***
-## Database og Client side
+## Database
 
 ### CRUD
 ### SQL eksempler
@@ -17,7 +17,7 @@
 ### JOIN
 
 ***
-## Netværk og Computerteknologi
+## Client side
 
 ### HTML, CSS og JavaScript
 ### Document Object Model
