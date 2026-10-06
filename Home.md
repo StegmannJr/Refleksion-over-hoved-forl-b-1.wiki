@@ -1,5 +1,4 @@
 # Program
-
 ## Grundlæggende Programmering og Object Orienteret Programmering
 
 ### Værdityper og ReferenceTyper
@@ -9,7 +8,6 @@
 ### Debugging værktøjer
 
 ***
-
 ## Database og Client side
 
 ### CRUD
@@ -19,7 +17,6 @@
 ### JOIN
 
 ***
-
 ## Netværk og Computerteknologi
 
 ### HTML, CSS og JavaScript
@@ -28,8 +25,7 @@
 ### Asynkron Programmering
 
 ***
-
 ## Konklusion
 
-### Opsumering
+### Opsummering
 ### Refleksioner
